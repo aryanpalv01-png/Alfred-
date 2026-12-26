@@ -62,7 +62,7 @@ Butler connects your Linux (X11) desktop directly to **`gemini-live-1`** over a 
 ## 3. Where Is Your Data Stored?
 - **Live Audio & Video Stream:** Streamed in-memory over WebSocket to Gemini Live API with `store=False`—not saved to disk locally and not persisted server-side.
 - **RAG Memory & Activity Episodes:** Stored 100% locally on your disk at `~/.local/share/butler/memory.db` (SQLite with FTS5 text index + `gemini-embedding-001` vector embeddings).
-- **API Key:** Stored locally in `/home/aryan/.gemini/antigravity/scratch/butler/.env`.
+<!-- - **API Key:** Stored locally in `/home/aryan/.gemini/antigravity/scratch/butler/.env`. -->
 
 ---
 
